@@ -1,0 +1,30 @@
+{
+  "ratio": 0.3,
+  "mekanisme": "MCAR",
+  "seed": 4,
+  "feature_cols": [
+    "bedrooms",
+    "bathrooms",
+    "sqft_living",
+    "sqft_lot",
+    "floors",
+    "sqft_above",
+    "sqft_basement",
+    "yr_built",
+    "yr_renovated",
+    "lat",
+    "long",
+    "sqft_living15",
+    "sqft_lot15",
+    "waterfront",
+    "view",
+    "condition",
+    "grade",
+    "zipcode"
+  ],
+  "proporsi_missing_aktual": {
+    "train": 0.29975910870219813,
+    "val": 0.29934701012905546,
+    "test": 0.30085845734700695
+  }
+}
