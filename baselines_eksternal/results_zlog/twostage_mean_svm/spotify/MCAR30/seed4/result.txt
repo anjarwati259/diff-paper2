@@ -1,0 +1,1 @@
+test | twostage_mean_svm | Acc 0.4963 F1(macro) 0.4799 AUC 0.8016 Brier 0.6484 | waktu 43s

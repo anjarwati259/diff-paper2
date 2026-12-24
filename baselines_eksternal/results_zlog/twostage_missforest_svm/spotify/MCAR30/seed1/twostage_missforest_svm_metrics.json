@@ -1,0 +1,149 @@
+{
+  "method": "twostage_missforest_svm",
+  "imputer": "missforest",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 1,
+  "args": {
+    "imputer": "missforest",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 1,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9787795753703209,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.4956880389951256,
+      "balanced_acc": 0.487481520782719,
+      "f1_macro": 0.47843622696189886,
+      "f1_weighted": 0.4840529518187251,
+      "precision_w": 0.4825045431528457,
+      "recall_w": 0.4956880389951256,
+      "nll": 1.3247776129748197,
+      "brier": 0.6449482320902908,
+      "ece": 0.017327476455908677,
+      "aurc": 0.3505221166743253,
+      "entropy": 1.3398915277912957,
+      "auc": 0.8064049774525754,
+      "auc_weighted": 0.808692273775626
+    },
+    "y_ts": {
+      "acc": 0.4956880389951256,
+      "balanced_acc": 0.487481520782719,
+      "f1_macro": 0.47843622696189886,
+      "f1_weighted": 0.4840529518187251,
+      "precision_w": 0.4825045431528457,
+      "recall_w": 0.4956880389951256,
+      "nll": 1.324602774053794,
+      "brier": 0.6448860977156755,
+      "ece": 0.015829877540255055,
+      "aurc": 0.3504698308985449,
+      "entropy": 1.3256997036096865,
+      "auc": 0.8064362977374682,
+      "auc_weighted": 0.8087257961660942
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.494750656167979,
+      "balanced_acc": 0.4829399441475825,
+      "f1_macro": 0.47471805437304887,
+      "f1_weighted": 0.4825260760217188,
+      "precision_w": 0.4801887075367826,
+      "recall_w": 0.494750656167979,
+      "nll": 1.3267607281425435,
+      "brier": 0.644900143349698,
+      "ece": 0.025333181549754974,
+      "aurc": 0.34609686877258516,
+      "entropy": 1.3461429057420777,
+      "auc": 0.8042237423483157,
+      "auc_weighted": 0.807505854367458
+    },
+    "y_ts": {
+      "acc": 0.494750656167979,
+      "balanced_acc": 0.4829399441475825,
+      "f1_macro": 0.47471805437304887,
+      "f1_weighted": 0.4825260760217188,
+      "precision_w": 0.4801887075367826,
+      "recall_w": 0.494750656167979,
+      "nll": 1.3264917731119108,
+      "brier": 0.644755903958239,
+      "ece": 0.026656728950895662,
+      "aurc": 0.3460096950425924,
+      "entropy": 1.3320967826788115,
+      "auc": 0.8042533876111979,
+      "auc_weighted": 0.8075365647470752
+    }
+  },
+  "svm_time_s": 41.54894948005676,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.7166605206243986,
+      "rmse": 0.9673787636559852,
+      "acc": 0.35236657490453777,
+      "n_sel_numerik": 67193,
+      "n_sel_kategorik": 11261
+    },
+    "val": {
+      "mae": 0.7279136574122903,
+      "rmse": 0.9799151837786688,
+      "acc": 0.352522639068564,
+      "n_sel_numerik": 9663,
+      "n_sel_kategorik": 1546
+    },
+    "test": {
+      "mae": 0.7294677871680647,
+      "rmse": 0.9885233475120028,
+      "acc": 0.3407009788443322,
+      "n_sel_numerik": 19366,
+      "n_sel_kategorik": 3167
+    }
+  },
+  "total_time_s": 41.786946296691895
+}

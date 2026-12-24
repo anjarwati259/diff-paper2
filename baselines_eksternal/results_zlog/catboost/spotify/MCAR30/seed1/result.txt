@@ -1,0 +1,1 @@
+test | catboost | Acc 0.5174 F1(macro) 0.5007 AUC 0.8250 Brier 0.6088 | waktu 68s

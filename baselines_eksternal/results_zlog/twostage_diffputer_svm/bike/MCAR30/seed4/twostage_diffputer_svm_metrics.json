@@ -1,0 +1,93 @@
+{
+  "method": "twostage_diffputer_svm",
+  "imputer": "diffputer",
+  "prediktor": "SVR",
+  "task": "regression",
+  "dataset": "bike",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 4,
+  "args": {
+    "imputer": "diffputer",
+    "dataset": "bike",
+    "ratio": 0.3,
+    "seed": 4,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "val": {
+    "rmse": 0.7128443465297972,
+    "mae": 0.5191731312371388,
+    "r2": 0.4901336137893282,
+    "crps": NaN
+  },
+  "test": {
+    "rmse": 0.6972711511123292,
+    "mae": 0.5006607667575607,
+    "r2": 0.5109423399918984,
+    "crps": NaN
+  },
+  "svm_time_s": 4.400008201599121,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "cache_size": 200,
+      "coef0": 0.0,
+      "degree": 3,
+      "epsilon": 0.1,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "yr",
+      "mnth",
+      "hr",
+      "temp",
+      "atemp",
+      "hum",
+      "windspeed",
+      "season",
+      "holiday",
+      "weekday",
+      "workingday",
+      "weathersit"
+    ],
+    "n_fitur_model": 12,
+    "standardisasi_y": {
+      "mean": 4.567921605167222,
+      "std": 1.4188254596024283,
+      "log1p": true
+    }
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.542894477559577,
+      "rmse": 0.842430443114833,
+      "acc": 0.7045655050727834,
+      "n_sel_numerik": 25469,
+      "n_sel_kategorik": 18136
+    },
+    "val": {
+      "mae": 0.5494726005352266,
+      "rmse": 0.8452417435332079,
+      "acc": 0.7139057750759878,
+      "n_sel_numerik": 3715,
+      "n_sel_kategorik": 2632
+    },
+    "test": {
+      "mae": 0.5425440291260603,
+      "rmse": 0.8422057928055533,
+      "acc": 0.7070746443188463,
+      "n_sel_numerik": 7237,
+      "n_sel_kategorik": 5131
+    }
+  },
+  "total_time_s": 4.577844142913818
+}

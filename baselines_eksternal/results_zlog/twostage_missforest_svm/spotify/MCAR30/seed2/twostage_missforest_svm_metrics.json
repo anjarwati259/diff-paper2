@@ -1,0 +1,149 @@
+{
+  "method": "twostage_missforest_svm",
+  "imputer": "missforest",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 2,
+  "args": {
+    "imputer": "missforest",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 2,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9723353094079873,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.4844394450693663,
+      "balanced_acc": 0.47447556403499774,
+      "f1_macro": 0.4647126490034154,
+      "f1_weighted": 0.4716523364702217,
+      "precision_w": 0.46883388205215404,
+      "recall_w": 0.4844394450693663,
+      "nll": 1.3362893694777827,
+      "brier": 0.6505953385258645,
+      "ece": 0.026554624925253678,
+      "aurc": 0.3626781344343934,
+      "entropy": 1.3482402537256433,
+      "auc": 0.803528964789237,
+      "auc_weighted": 0.8058834855490499
+    },
+    "y_ts": {
+      "acc": 0.4844394450693663,
+      "balanced_acc": 0.47447556403499774,
+      "f1_macro": 0.4647126490034154,
+      "f1_weighted": 0.4716523364702217,
+      "precision_w": 0.46883388205215404,
+      "recall_w": 0.4844394450693663,
+      "nll": 1.3362056458659903,
+      "brier": 0.6504936361325477,
+      "ece": 0.030218435529258673,
+      "aurc": 0.3622477187549281,
+      "entropy": 1.3300688815068713,
+      "auc": 0.8035353029497238,
+      "auc_weighted": 0.8058892591445469
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.494750656167979,
+      "balanced_acc": 0.48980604100362174,
+      "f1_macro": 0.4801538283564015,
+      "f1_weighted": 0.48341174232345013,
+      "precision_w": 0.4810631520063794,
+      "recall_w": 0.494750656167979,
+      "nll": 1.3256444090053894,
+      "brier": 0.6459438639797979,
+      "ece": 0.019965642876768636,
+      "aurc": 0.35478435025651683,
+      "entropy": 1.347876040372319,
+      "auc": 0.8071141820894226,
+      "auc_weighted": 0.8084205740693184
+    },
+    "y_ts": {
+      "acc": 0.494750656167979,
+      "balanced_acc": 0.48980604100362174,
+      "f1_macro": 0.4801538283564015,
+      "f1_weighted": 0.48341174232345013,
+      "precision_w": 0.4810631520063794,
+      "recall_w": 0.494750656167979,
+      "nll": 1.3252687797737817,
+      "brier": 0.6457536691498236,
+      "ece": 0.020096314954616213,
+      "aurc": 0.3546732355152525,
+      "entropy": 1.3296619277806077,
+      "auc": 0.8071138738098651,
+      "auc_weighted": 0.8084245997369383
+    }
+  },
+  "svm_time_s": 41.69676089286804,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 2,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.712766786375093,
+      "rmse": 0.962072909301896,
+      "acc": 0.33102455698479805,
+      "n_sel_numerik": 67368,
+      "n_sel_kategorik": 11117
+    },
+    "val": {
+      "mae": 0.720105271126802,
+      "rmse": 0.9772093753064693,
+      "acc": 0.3275862068965517,
+      "n_sel_numerik": 9678,
+      "n_sel_kategorik": 1566
+    },
+    "test": {
+      "mae": 0.7104884045416126,
+      "rmse": 0.9643912318027273,
+      "acc": 0.3355521936459909,
+      "n_sel_numerik": 19258,
+      "n_sel_kategorik": 3305
+    }
+  },
+  "total_time_s": 41.93293261528015
+}

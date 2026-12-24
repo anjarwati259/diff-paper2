@@ -1,0 +1,149 @@
+{
+  "method": "twostage_mean_svm",
+  "imputer": "mean",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 2,
+  "args": {
+    "imputer": "mean",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 2,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9883943515043896,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.48256467941507314,
+      "balanced_acc": 0.47288473441904344,
+      "f1_macro": 0.46407323006006734,
+      "f1_weighted": 0.47087955393973824,
+      "precision_w": 0.46826111943574733,
+      "recall_w": 0.48256467941507314,
+      "nll": 1.3407817703092586,
+      "brier": 0.6544634026812195,
+      "ece": 0.02181552031965367,
+      "aurc": 0.3603948674889133,
+      "entropy": 1.3466728291903998,
+      "auc": 0.8009514009497328,
+      "auc_weighted": 0.8035265199941644
+    },
+    "y_ts": {
+      "acc": 0.48256467941507314,
+      "balanced_acc": 0.47288473441904344,
+      "f1_macro": 0.46407323006006734,
+      "f1_weighted": 0.47087955393973824,
+      "precision_w": 0.46826111943574733,
+      "recall_w": 0.48256467941507314,
+      "nll": 1.340755450508353,
+      "brier": 0.6544464435534514,
+      "ece": 0.023348020865470064,
+      "aurc": 0.36028548053382714,
+      "entropy": 1.339348025400036,
+      "auc": 0.8009522136822711,
+      "auc_weighted": 0.8035258684696437
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.49062617172853396,
+      "balanced_acc": 0.48578222920519626,
+      "f1_macro": 0.47710678094286835,
+      "f1_weighted": 0.4803231648148828,
+      "precision_w": 0.4777947728500309,
+      "recall_w": 0.49062617172853396,
+      "nll": 1.330484552770182,
+      "brier": 0.6510405101974125,
+      "ece": 0.019351721130840816,
+      "aurc": 0.3621548319848725,
+      "entropy": 1.3461399108056324,
+      "auc": 0.8055299427303285,
+      "auc_weighted": 0.8068945554041881
+    },
+    "y_ts": {
+      "acc": 0.49062617172853396,
+      "balanced_acc": 0.48578222920519626,
+      "f1_macro": 0.47710678094286835,
+      "f1_weighted": 0.4803231648148828,
+      "precision_w": 0.4777947728500309,
+      "recall_w": 0.49062617172853396,
+      "nll": 1.3303437054682838,
+      "brier": 0.6509927695139622,
+      "ece": 0.01899535372059389,
+      "aurc": 0.3620909044741348,
+      "entropy": 1.3387938266628736,
+      "auc": 0.8055201918820805,
+      "auc_weighted": 0.8068861350818707
+    }
+  },
+  "svm_time_s": 42.88207173347473,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 2,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.7654932218605501,
+      "rmse": 0.9944477432964324,
+      "acc": 0.3425384546190519,
+      "n_sel_numerik": 67368,
+      "n_sel_kategorik": 11117
+    },
+    "val": {
+      "mae": 0.775633139835914,
+      "rmse": 1.0140101461100919,
+      "acc": 0.3301404853128991,
+      "n_sel_numerik": 9678,
+      "n_sel_kategorik": 1566
+    },
+    "test": {
+      "mae": 0.7713454973190625,
+      "rmse": 1.002255396479053,
+      "acc": 0.35521936459909226,
+      "n_sel_numerik": 19258,
+      "n_sel_kategorik": 3305
+    }
+  },
+  "total_time_s": 43.121347427368164
+}

@@ -1,0 +1,1 @@
+test | twostage_miwae_svm | Acc 0.4738 F1(macro) 0.4580 AUC 0.7918 Brier 0.6647 | waktu 45s

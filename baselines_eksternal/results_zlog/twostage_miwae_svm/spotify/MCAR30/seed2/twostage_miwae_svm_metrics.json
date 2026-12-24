@@ -1,0 +1,149 @@
+{
+  "method": "twostage_miwae_svm",
+  "imputer": "miwae",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 2,
+  "args": {
+    "imputer": "miwae",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 2,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9706649138538594,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.4566929133858268,
+      "balanced_acc": 0.44679400234252215,
+      "f1_macro": 0.43725454608270714,
+      "f1_weighted": 0.4442432829628413,
+      "precision_w": 0.441488359230747,
+      "recall_w": 0.4566929133858268,
+      "nll": 1.3950190990481108,
+      "brier": 0.6762906726984705,
+      "ece": 0.022593982136083154,
+      "aurc": 0.3896665599658729,
+      "entropy": 1.405892330968483,
+      "auc": 0.7828606909665292,
+      "auc_weighted": 0.7853427821053469
+    },
+    "y_ts": {
+      "acc": 0.4566929133858268,
+      "balanced_acc": 0.44679400234252215,
+      "f1_macro": 0.43725454608270714,
+      "f1_weighted": 0.4442432829628413,
+      "precision_w": 0.441488359230747,
+      "recall_w": 0.4566929133858268,
+      "nll": 1.3949507087720017,
+      "brier": 0.6761870912391825,
+      "ece": 0.0236969782598297,
+      "aurc": 0.38950355578209345,
+      "entropy": 1.3885035019188554,
+      "auc": 0.7829210346739032,
+      "auc_weighted": 0.7853992033402354
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.4634420697412823,
+      "balanced_acc": 0.45803891932880764,
+      "f1_macro": 0.4485818450809256,
+      "f1_weighted": 0.4522809600844643,
+      "precision_w": 0.4486745392798477,
+      "recall_w": 0.4634420697412823,
+      "nll": 1.3788001412622843,
+      "brier": 0.6700239550821977,
+      "ece": 0.017638825174110404,
+      "aurc": 0.3823550631802705,
+      "entropy": 1.397162371023368,
+      "auc": 0.7884916745408321,
+      "auc_weighted": 0.7901082750766815
+    },
+    "y_ts": {
+      "acc": 0.4634420697412823,
+      "balanced_acc": 0.45803891932880764,
+      "f1_macro": 0.4485818450809256,
+      "f1_weighted": 0.4522809600844643,
+      "precision_w": 0.4486745392798477,
+      "recall_w": 0.4634420697412823,
+      "nll": 1.3785099882568077,
+      "brier": 0.6699233367890292,
+      "ece": 0.018794860123058088,
+      "aurc": 0.3822198377395857,
+      "entropy": 1.3794705193293715,
+      "auc": 0.7885197760743209,
+      "auc_weighted": 0.7901373509214834
+    }
+  },
+  "svm_time_s": 47.03868317604065,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 2,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.8092441339504136,
+      "rmse": 1.115132412993916,
+      "acc": 0.30763695241521993,
+      "n_sel_numerik": 67368,
+      "n_sel_kategorik": 11117
+    },
+    "val": {
+      "mae": 0.8301113360800123,
+      "rmse": 1.1458424375100844,
+      "acc": 0.2790549169859515,
+      "n_sel_numerik": 9678,
+      "n_sel_kategorik": 1566
+    },
+    "test": {
+      "mae": 0.8080838016714389,
+      "rmse": 1.1140226848045796,
+      "acc": 0.291981845688351,
+      "n_sel_numerik": 19258,
+      "n_sel_kategorik": 3305
+    }
+  },
+  "total_time_s": 47.27568507194519
+}

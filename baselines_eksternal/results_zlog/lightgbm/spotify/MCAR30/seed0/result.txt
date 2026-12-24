@@ -1,0 +1,1 @@
+test | lightgbm | Acc 0.5157 F1(macro) 0.5053 AUC 0.8280 Brier 0.6110 | waktu 2s

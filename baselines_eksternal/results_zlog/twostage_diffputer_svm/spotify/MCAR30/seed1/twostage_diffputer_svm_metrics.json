@@ -1,0 +1,149 @@
+{
+  "method": "twostage_diffputer_svm",
+  "imputer": "diffputer",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 1,
+  "args": {
+    "imputer": "diffputer",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 1,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9689989069925907,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.5020622422197225,
+      "balanced_acc": 0.4938719601105954,
+      "f1_macro": 0.4852126409218274,
+      "f1_weighted": 0.4907486435201095,
+      "precision_w": 0.48926617474953954,
+      "recall_w": 0.5020622422197225,
+      "nll": 1.3150468495522827,
+      "brier": 0.6392557086677924,
+      "ece": 0.028402970961550936,
+      "aurc": 0.3439225372244893,
+      "entropy": 1.3316152585332843,
+      "auc": 0.8104004637790617,
+      "auc_weighted": 0.8127952216698191
+    },
+    "y_ts": {
+      "acc": 0.5020622422197225,
+      "balanced_acc": 0.4938719601105954,
+      "f1_macro": 0.4852126409218274,
+      "f1_weighted": 0.4907486435201095,
+      "precision_w": 0.48926617474953954,
+      "recall_w": 0.5020622422197225,
+      "nll": 1.3148553793065956,
+      "brier": 0.63911932669304,
+      "ece": 0.02723656028802315,
+      "aurc": 0.3439017252012334,
+      "entropy": 1.310245663351255,
+      "auc": 0.8104228599616322,
+      "auc_weighted": 0.8128212260247176
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.5003749531308587,
+      "balanced_acc": 0.48849972982118833,
+      "f1_macro": 0.47955985400577666,
+      "f1_weighted": 0.4873552400745034,
+      "precision_w": 0.4850123731799405,
+      "recall_w": 0.5003749531308587,
+      "nll": 1.3201515709199725,
+      "brier": 0.6412851945412947,
+      "ece": 0.022492423863635033,
+      "aurc": 0.3428081016973538,
+      "entropy": 1.340819155468909,
+      "auc": 0.8053014455603984,
+      "auc_weighted": 0.8086827646864831
+    },
+    "y_ts": {
+      "acc": 0.5003749531308587,
+      "balanced_acc": 0.48849972982118833,
+      "f1_macro": 0.47955985400577666,
+      "f1_weighted": 0.4873552400745034,
+      "precision_w": 0.4850123731799405,
+      "recall_w": 0.5003749531308587,
+      "nll": 1.31982497745626,
+      "brier": 0.6410970739083879,
+      "ece": 0.01652052322204596,
+      "aurc": 0.3426714132416222,
+      "entropy": 1.3196968292311142,
+      "auc": 0.8053350989757725,
+      "auc_weighted": 0.8087185633286753
+    }
+  },
+  "svm_time_s": 48.35932540893555,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 1,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.6979593232860105,
+      "rmse": 0.9582481571230845,
+      "acc": 0.3573394902761744,
+      "n_sel_numerik": 67193,
+      "n_sel_kategorik": 11261
+    },
+    "val": {
+      "mae": 0.7022362168713014,
+      "rmse": 0.981577150537189,
+      "acc": 0.35446313065976714,
+      "n_sel_numerik": 9663,
+      "n_sel_kategorik": 1546
+    },
+    "test": {
+      "mae": 0.6929059062155879,
+      "rmse": 0.9687225751954777,
+      "acc": 0.35775181559835806,
+      "n_sel_numerik": 19366,
+      "n_sel_kategorik": 3167
+    }
+  },
+  "total_time_s": 48.649329662323
+}

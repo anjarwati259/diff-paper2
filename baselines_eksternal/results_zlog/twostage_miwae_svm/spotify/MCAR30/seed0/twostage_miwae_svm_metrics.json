@@ -1,0 +1,149 @@
+{
+  "method": "twostage_miwae_svm",
+  "imputer": "miwae",
+  "prediktor": "SVC",
+  "task": "classification",
+  "dataset": "spotify",
+  "mech": "MCAR",
+  "ratio": 0.3,
+  "seed": 0,
+  "args": {
+    "imputer": "miwae",
+    "dataset": "spotify",
+    "ratio": 0.3,
+    "seed": 0,
+    "mech": "MCAR",
+    "out_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results_zlog",
+    "imp_dir": "D:\\RETNO\\diff-paper2\\baselines_eksternal\\results",
+    "thr_objective": "f1_macro"
+  },
+  "T": 0.9935373634829183,
+  "ambang": null,
+  "val": {
+    "y_mentah": {
+      "acc": 0.46569178852643417,
+      "balanced_acc": 0.45812594879642604,
+      "f1_macro": 0.4476388436184864,
+      "f1_weighted": 0.4529180549967104,
+      "precision_w": 0.4502260681793143,
+      "recall_w": 0.46569178852643417,
+      "nll": 1.3621611123937092,
+      "brier": 0.6652072092248086,
+      "ece": 0.018657882158304637,
+      "aurc": 0.38197634271045083,
+      "entropy": 1.3766981856518061,
+      "auc": 0.7952137399446739,
+      "auc_weighted": 0.7970524134387595
+    },
+    "y_ts": {
+      "acc": 0.46569178852643417,
+      "balanced_acc": 0.45812594879642604,
+      "f1_macro": 0.4476388436184864,
+      "f1_weighted": 0.4529180549967104,
+      "precision_w": 0.4502260681793143,
+      "recall_w": 0.46569178852643417,
+      "nll": 1.362079268800805,
+      "brier": 0.6652019691779987,
+      "ece": 0.018804967308601327,
+      "aurc": 0.3819128386569645,
+      "entropy": 1.3727806251434886,
+      "auc": 0.7952172935251376,
+      "auc_weighted": 0.7970574176172603
+    }
+  },
+  "test": {
+    "y_mentah": {
+      "acc": 0.473753280839895,
+      "balanced_acc": 0.46657643429099194,
+      "f1_macro": 0.45797777133027173,
+      "f1_weighted": 0.4627476174571755,
+      "precision_w": 0.46046753172644844,
+      "recall_w": 0.473753280839895,
+      "nll": 1.3689291641842911,
+      "brier": 0.6646655710178285,
+      "ece": 0.016685886018463367,
+      "aurc": 0.36937246110797817,
+      "entropy": 1.3768194883425633,
+      "auc": 0.7917666958435814,
+      "auc_weighted": 0.7937326730061063
+    },
+    "y_ts": {
+      "acc": 0.473753280839895,
+      "balanced_acc": 0.46657643429099194,
+      "f1_macro": 0.45797777133027173,
+      "f1_weighted": 0.4627476174571755,
+      "precision_w": 0.46046753172644844,
+      "recall_w": 0.473753280839895,
+      "nll": 1.3688905783060432,
+      "brier": 0.6646432049771375,
+      "ece": 0.01749665931110793,
+      "aurc": 0.3693531013926157,
+      "entropy": 1.3728948627163327,
+      "auc": 0.7917717191674517,
+      "auc_weighted": 0.7937382829772209
+    }
+  },
+  "svm_time_s": 44.38757801055908,
+  "svm": {
+    "params": {
+      "C": 1.0,
+      "break_ties": false,
+      "cache_size": 200,
+      "class_weight": null,
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": "scale",
+      "kernel": "rbf",
+      "max_iter": -1,
+      "probability": true,
+      "random_state": 0,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "kolom_onehot": [],
+    "kolom_numerik": [
+      "track_popularity",
+      "danceability",
+      "energy",
+      "loudness",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "duration_ms",
+      "release_year",
+      "key",
+      "mode"
+    ],
+    "n_fitur_model": 14,
+    "standardisasi_y": null
+  },
+  "imputasi": {
+    "train": {
+      "mae": 0.7577596030905113,
+      "rmse": 1.0676340963853066,
+      "acc": 0.3011737506669038,
+      "n_sel_numerik": 67163,
+      "n_sel_kategorik": 11246
+    },
+    "val": {
+      "mae": 0.7437890853929571,
+      "rmse": 1.0486057303099083,
+      "acc": 0.29055690072639223,
+      "n_sel_numerik": 9793,
+      "n_sel_kategorik": 1652
+    },
+    "test": {
+      "mae": 0.754517728761541,
+      "rmse": 1.0643335939796779,
+      "acc": 0.300830513688096,
+      "n_sel_numerik": 19259,
+      "n_sel_kategorik": 3251
+    }
+  },
+  "total_time_s": 44.6227810382843
+}
