@@ -1,0 +1,18 @@
+iteration 0 | val | imputasi MAE 0.455352 RMSE 0.917385 ACC 0.5484615384615384 | akhir Acc 0.8800 F1(macro) 0.7208 AUC 0.8289 Brier 0.1885 | pm (sigma 2.34) Acc 0.8848 F1(macro) 0.7225 AUC 0.8633 Brier 0.1742
+iteration 0 | test | imputasi MAE 0.492659 RMSE 0.947778 ACC 0.56720741599073 | akhir Acc 0.8625 F1(macro) 0.7008 AUC 0.8118 Brier 0.2017 | pm (sigma 2.34) Acc 0.8715 F1(macro) 0.6953 AUC 0.8630 Brier 0.1864
+iteration 1 | val | imputasi MAE 0.364131 RMSE 0.849259 ACC 0.551923076923077 | akhir Acc 0.8719 F1(macro) 0.7069 AUC 0.8072 Brier 0.1932 | pm (sigma 1.94) Acc 0.8824 F1(macro) 0.7141 AUC 0.8652 Brier 0.1755
+iteration 1 | test | imputasi MAE 0.388327 RMSE 0.817089 ACC 0.5666280417149478 | akhir Acc 0.8654 F1(macro) 0.7019 AUC 0.8079 Brier 0.1992 | pm (sigma 1.94) Acc 0.8735 F1(macro) 0.7014 AUC 0.8683 Brier 0.1846
+iteration 2 | val | imputasi MAE 0.373603 RMSE 0.833426 ACC 0.5446153846153846 | akhir Acc 0.8808 F1(macro) 0.7186 AUC 0.8044 Brier 0.1889 | pm (sigma 3.36) Acc 0.8848 F1(macro) 0.7103 AUC 0.8675 Brier 0.1740
+iteration 2 | test | imputasi MAE 0.406118 RMSE 0.855904 ACC 0.5650830436461954 | akhir Acc 0.8629 F1(macro) 0.6882 AUC 0.8042 Brier 0.2079 | pm (sigma 3.36) Acc 0.8698 F1(macro) 0.6896 AUC 0.8685 Brier 0.1836
+iteration 3 | val | imputasi MAE 0.375412 RMSE 0.840644 ACC 0.5388461538461539 | akhir Acc 0.8751 F1(macro) 0.7159 AUC 0.8059 Brier 0.1923 | pm (sigma 2.34) Acc 0.8832 F1(macro) 0.7117 AUC 0.8733 Brier 0.1737
+iteration 3 | test | imputasi MAE 0.405524 RMSE 0.851753 ACC 0.5587099266125918 | akhir Acc 0.8633 F1(macro) 0.7002 AUC 0.8126 Brier 0.1993 | pm (sigma 2.34) Acc 0.8706 F1(macro) 0.6934 AUC 0.8663 Brier 0.1853
+iteration 4 | val | imputasi MAE 0.375622 RMSE 0.852451 ACC 0.5496153846153846 | akhir Acc 0.8654 F1(macro) 0.6938 AUC 0.8238 Brier 0.1935 | pm (sigma 8.96) Acc 0.8873 F1(macro) 0.7243 AUC 0.8681 Brier 0.1734
+iteration 4 | test | imputasi MAE 0.404231 RMSE 0.843552 ACC 0.5596755504055619 | akhir Acc 0.8621 F1(macro) 0.6906 AUC 0.8070 Brier 0.2013 | pm (sigma 8.96) Acc 0.8706 F1(macro) 0.6969 AUC 0.8701 Brier 0.1845
+HASIL pm x terakhir | val | Acc 0.8873 F1(macro) 0.7243 AUC 0.8681 Brier 0.1734  <- UTAMA
+HASIL pm x terakhir | test | Acc 0.8706 F1(macro) 0.6969 AUC 0.8701 Brier 0.1845  <- UTAMA
+HASIL akhir x terakhir | val | Acc 0.8654 F1(macro) 0.6938 AUC 0.8238 Brier 0.1935
+HASIL akhir x terakhir | test | Acc 0.8621 F1(macro) 0.6906 AUC 0.8070 Brier 0.2013
+HASIL pm x ensemble | val | Acc 0.8840 F1(macro) 0.7146 AUC 0.8687 Brier 0.1737
+HASIL pm x ensemble | test | Acc 0.8731 F1(macro) 0.7009 AUC 0.8721 Brier 0.1826
+HASIL akhir x ensemble | val | Acc 0.8840 F1(macro) 0.7146 AUC 0.8608 Brier 0.1778
+HASIL akhir x ensemble | test | Acc 0.8670 F1(macro) 0.6824 AUC 0.8584 Brier 0.1885
