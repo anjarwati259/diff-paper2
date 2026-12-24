@@ -1,0 +1,10 @@
+iteration 0 | val | imputasi MAE 0.654726 RMSE 0.825179 ACC 0.7108 ACC_terdekat 0.7124 | y RMSE 0.6656 MAE 0.4701 R2 0.5545 CRPS 0.3092 cov 0.731 | lambda_y mean 1.165
+iteration 0 | test | imputasi MAE 0.650039 RMSE 0.817233 ACC 0.6812619502868069 ACC_terdekat 0.6824091778202677 | y RMSE 0.6662 MAE 0.4843 R2 0.5663 CRPS 0.3145 cov 0.723 | lambda_y mean 1.165
+iteration 1 | val | imputasi MAE 0.590258 RMSE 0.792824 ACC 0.7268 ACC_terdekat 0.7288 | y RMSE 0.6786 MAE 0.4695 R2 0.5369 CRPS 0.3183 cov 0.727 | lambda_y mean 1.144
+iteration 1 | test | imputasi MAE 0.575126 RMSE 0.770942 ACC 0.6950286806883366 ACC_terdekat 0.6961759082217973 | y RMSE 0.6622 MAE 0.4714 R2 0.5716 CRPS 0.3124 cov 0.722 | lambda_y mean 1.144
+iteration 2 | val | imputasi MAE 0.562254 RMSE 0.778267 ACC 0.7316 ACC_terdekat 0.7336 | y RMSE 0.6563 MAE 0.4547 R2 0.5669 CRPS 0.3083 cov 0.708 | lambda_y mean 1.122
+iteration 2 | test | imputasi MAE 0.556256 RMSE 0.768172 ACC 0.7080305927342256 ACC_terdekat 0.708604206500956 | y RMSE 0.6565 MAE 0.4695 R2 0.5789 CRPS 0.3132 cov 0.694 | lambda_y mean 1.122
+iteration 3 | val | imputasi MAE 0.557196 RMSE 0.781024 ACC 0.7304 ACC_terdekat 0.732 | y RMSE 0.6897 MAE 0.4854 R2 0.5217 CRPS 0.3243 cov 0.719 | lambda_y mean 1.110
+iteration 3 | test | imputasi MAE 0.559706 RMSE 0.776168 ACC 0.702868068833652 ACC_terdekat 0.7040152963671128 | y RMSE 0.6880 MAE 0.4984 R2 0.5375 CRPS 0.3312 cov 0.687 | lambda_y mean 1.110
+iteration 4 | val | imputasi MAE 0.554233 RMSE 0.778919 ACC 0.726 ACC_terdekat 0.7272 | y RMSE 0.6520 MAE 0.4556 R2 0.5724 CRPS 0.3053 cov 0.710 | lambda_y mean 1.159
+iteration 4 | test | imputasi MAE 0.545598 RMSE 0.760621 ACC 0.7036328871892925 ACC_terdekat 0.7063097514340344 | y RMSE 0.6520 MAE 0.4650 R2 0.5846 CRPS 0.3090 cov 0.713 | lambda_y mean 1.159
