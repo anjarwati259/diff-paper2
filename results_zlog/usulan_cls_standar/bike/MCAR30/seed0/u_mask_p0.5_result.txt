@@ -1,0 +1,18 @@
+iteration 0 | val | imputasi MAE 0.871176 RMSE 0.999760 ACC 0.538 | sampel RMSE 0.6712 MAE 0.4517 R2 0.5470 CRPS 0.3346 Cov 0.666 (ideal 0.818) Lebar 1.1536 | pm (sigma 0.443) RMSE 0.5836 MAE 0.4032 R2 0.6575 CRPS 0.3346 Cov 0.666 (ideal 0.818) Lebar 1.1536
+iteration 0 | test | imputasi MAE 0.860099 RMSE 0.990105 ACC 0.5325047801147228 | sampel RMSE 0.6292 MAE 0.4336 R2 0.6131 CRPS 0.3160 Cov 0.658 (ideal 0.818) Lebar 1.1295 | pm (sigma 0.443) RMSE 0.5815 MAE 0.4107 R2 0.6696 CRPS 0.3160 Cov 0.658 (ideal 0.818) Lebar 1.1295
+iteration 1 | val | imputasi MAE 0.638206 RMSE 0.810724 ACC 0.7012 | sampel RMSE 0.6065 MAE 0.3941 R2 0.6301 CRPS 0.2849 Cov 0.670 (ideal 0.818) Lebar 0.9975 | pm (sigma 0.867) RMSE 0.5590 MAE 0.3768 R2 0.6858 CRPS 0.2849 Cov 0.670 (ideal 0.818) Lebar 0.9975
+iteration 1 | test | imputasi MAE 0.628271 RMSE 0.800168 ACC 0.6959847036328872 | sampel RMSE 0.5780 MAE 0.3801 R2 0.6735 CRPS 0.2714 Cov 0.683 (ideal 0.818) Lebar 1.0112 | pm (sigma 0.867) RMSE 0.5466 MAE 0.3741 R2 0.7081 CRPS 0.2714 Cov 0.683 (ideal 0.818) Lebar 1.0112
+iteration 2 | val | imputasi MAE 0.582043 RMSE 0.784122 ACC 0.7176 | sampel RMSE 0.6191 MAE 0.4008 R2 0.6145 CRPS 0.2909 Cov 0.685 (ideal 0.818) Lebar 1.0475 | pm (sigma 0.559) RMSE 0.5525 MAE 0.3690 R2 0.6930 CRPS 0.2909 Cov 0.685 (ideal 0.818) Lebar 1.0475
+iteration 2 | test | imputasi MAE 0.575192 RMSE 0.776718 ACC 0.6990439770554493 | sampel RMSE 0.5773 MAE 0.3816 R2 0.6743 CRPS 0.2753 Cov 0.680 (ideal 0.818) Lebar 1.0321 | pm (sigma 0.559) RMSE 0.5427 MAE 0.3681 R2 0.7122 CRPS 0.2753 Cov 0.680 (ideal 0.818) Lebar 1.0321
+iteration 3 | val | imputasi MAE 0.564240 RMSE 0.785227 ACC 0.7276 | sampel RMSE 0.6190 MAE 0.4047 R2 0.6146 CRPS 0.2956 Cov 0.643 (ideal 0.818) Lebar 0.9942 | pm (sigma 0.867) RMSE 0.5583 MAE 0.3747 R2 0.6865 CRPS 0.2956 Cov 0.643 (ideal 0.818) Lebar 0.9942
+iteration 3 | test | imputasi MAE 0.559994 RMSE 0.772279 ACC 0.698661567877629 | sampel RMSE 0.5873 MAE 0.3922 R2 0.6630 CRPS 0.2867 Cov 0.643 (ideal 0.818) Lebar 0.9773 | pm (sigma 0.867) RMSE 0.5445 MAE 0.3706 R2 0.7103 CRPS 0.2867 Cov 0.643 (ideal 0.818) Lebar 0.9773
+iteration 4 | val | imputasi MAE 0.568047 RMSE 0.796597 ACC 0.7156 | sampel RMSE 0.6258 MAE 0.4155 R2 0.6061 CRPS 0.3071 Cov 0.612 (ideal 0.818) Lebar 0.9710 | pm (sigma 1.07) RMSE 0.5551 MAE 0.3767 R2 0.6901 CRPS 0.3071 Cov 0.612 (ideal 0.818) Lebar 0.9710
+iteration 4 | test | imputasi MAE 0.555220 RMSE 0.772709 ACC 0.6994263862332696 | sampel RMSE 0.5963 MAE 0.3928 R2 0.6525 CRPS 0.2886 Cov 0.632 (ideal 0.818) Lebar 0.9564 | pm (sigma 1.07) RMSE 0.5452 MAE 0.3759 R2 0.7096 CRPS 0.2886 Cov 0.632 (ideal 0.818) Lebar 0.9564
+HASIL pm x terakhir | val | RMSE 0.5551 MAE 0.3767 R2 0.6901 CRPS 0.3071 Cov 0.612 (ideal 0.818) Lebar 0.9710  <- UTAMA
+HASIL pm x terakhir | test | RMSE 0.5452 MAE 0.3759 R2 0.7096 CRPS 0.2886 Cov 0.632 (ideal 0.818) Lebar 0.9564  <- UTAMA
+HASIL sampel x terakhir | val | RMSE 0.6258 MAE 0.4155 R2 0.6061 CRPS 0.3071 Cov 0.612 (ideal 0.818) Lebar 0.9710
+HASIL sampel x terakhir | test | RMSE 0.5963 MAE 0.3928 R2 0.6525 CRPS 0.2886 Cov 0.632 (ideal 0.818) Lebar 0.9564
+HASIL pm x ensemble | val | RMSE 0.5513 MAE 0.3654 R2 0.6943 CRPS 0.2713 Cov 0.925 (ideal 0.961) Lebar 1.7138
+HASIL pm x ensemble | test | RMSE 0.5365 MAE 0.3632 R2 0.7188 CRPS 0.2555 Cov 0.926 (ideal 0.961) Lebar 1.7047
+HASIL sampel x ensemble | val | RMSE 0.5818 MAE 0.3747 R2 0.6596 CRPS 0.2713 Cov 0.925 (ideal 0.961) Lebar 1.7138
+HASIL sampel x ensemble | test | RMSE 0.5437 MAE 0.3551 R2 0.7112 CRPS 0.2555 Cov 0.926 (ideal 0.961) Lebar 1.7047
