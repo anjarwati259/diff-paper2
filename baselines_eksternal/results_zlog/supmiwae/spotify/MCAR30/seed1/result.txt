@@ -1,0 +1,1 @@
+test | supmiwae | Acc 0.4709 F1(macro) 0.4504 AUC 0.7935 Brier 0.6613 | waktu 545s
