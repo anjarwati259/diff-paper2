@@ -1,0 +1,1 @@
+test | twostage_diffputer_svm | Acc 0.8694 F1(macro) 0.6391 AUC 0.7861 Brier 0.2060 [ambang val 0.192: Acc 0.8564 F1(macro) 0.6973] | waktu 5s
