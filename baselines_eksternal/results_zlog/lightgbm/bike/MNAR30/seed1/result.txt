@@ -1,0 +1,1 @@
+test | lightgbm | RMSE 0.5530 MAE 0.3691 R2 0.7020 CRPS 0.2570 | waktu 3s
