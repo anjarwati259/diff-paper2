@@ -1,0 +1,1 @@
+test | supmiwae | RMSE 0.8869 MAE 0.7028 R2 0.2314 CRPS 0.4847 | waktu 468s
