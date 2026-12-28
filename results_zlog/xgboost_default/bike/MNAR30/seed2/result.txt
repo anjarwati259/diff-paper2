@@ -1,0 +1,2 @@
+val | y RMSE 0.5368 MAE 0.3591 R2 0.7350 CRPS 0.2477 cov 0.727 cov_q 0.852 covmm 0.787
+test | y RMSE 0.5455 MAE 0.3624 R2 0.7142 CRPS 0.2461 cov 0.722 cov_q 0.850 covmm 0.782
