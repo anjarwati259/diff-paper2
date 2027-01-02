@@ -1,0 +1,1 @@
+test | catboost | RMSE 0.3929 MAE 0.2884 R2 0.8531 CRPS 0.2174 | waktu 160s
