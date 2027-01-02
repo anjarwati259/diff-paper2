@@ -1,0 +1,1 @@
+test | twostage_diffputer_svm | RMSE 0.7223 MAE 0.5102 R2 0.4989 | waktu 4s
