@@ -1,0 +1,1 @@
+test | twostage_knn_svm | RMSE 0.8228 MAE 0.6290 R2 0.3577 | waktu 9s
