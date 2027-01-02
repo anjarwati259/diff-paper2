@@ -1,0 +1,1 @@
+test | neumiss | RMSE 0.4216 MAE 0.3074 R2 0.8313 CRPS nan | waktu 5795s
