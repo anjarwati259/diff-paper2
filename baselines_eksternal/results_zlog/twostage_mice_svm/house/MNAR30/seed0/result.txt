@@ -1,0 +1,1 @@
+test | twostage_mice_svm | RMSE 0.5713 MAE 0.4200 R2 0.6903 | waktu 9s

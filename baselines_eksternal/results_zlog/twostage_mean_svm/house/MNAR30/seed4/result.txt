@@ -1,0 +1,1 @@
+test | twostage_mean_svm | RMSE 0.5216 MAE 0.3811 R2 0.7411 | waktu 8s
